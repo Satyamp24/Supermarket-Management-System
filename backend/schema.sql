@@ -1,0 +1,13 @@
+-- Existing supermarket schema reference
+-- Tables already present in the local database:
+-- users(id, username, password)
+-- customer(customer_id, name, phone)
+-- category(category_id, name)
+-- product(product_id, name, price, stock, category_id)
+-- bill(bill_id, customer_id, emp_id, date, total_amount, status)
+-- bill_items(bill_id, product_id, quantity, total_price)
+-- payment(payment_id, bill_id, amount, payment_method, payment_date)
+--
+-- Inventory triggers already present:
+-- reduce_stock AFTER INSERT ON bill_items
+-- increase_stock AFTER INSERT ON purchase_items
